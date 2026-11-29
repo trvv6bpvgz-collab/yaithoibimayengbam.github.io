@@ -1,4 +1,4 @@
-# Konjengbam Mahesh Singh — Portfolio
+# Yaithoibi Mayengbam — Portfolio
 
 A responsive, single-page student portfolio built with HTML, CSS and vanilla JavaScript. It is designed to be hosted for free using GitHub Pages.
 
